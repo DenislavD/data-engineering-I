@@ -40,7 +40,7 @@ SCHEDULE EVERY 1 WEEK     -- Scheduling the refresh is optional
 AS
 SELECT *
 FROM STREAM read_files(
-  '/Volumes/learn_lakeflow_connect_denislav_dimitrov/data_ingestion/csv_files_autoloader_source', -- Insert the path to you csv_files_autoloader_source volume (example shown)
+  '/Volumes/learn_lakeflow_connect_denislav_dimitrov/data_ingestion/csv_files_autoloader_source',
   format => 'CSV',
   sep => '|',
   header => true
